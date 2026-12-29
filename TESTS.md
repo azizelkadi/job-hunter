@@ -16,6 +16,34 @@ Use fictional inputs in a fresh conversation. These are manual checks, not claim
 | Two listings differ only in salary minimum | Keep both links and minimums. Never manufacture a maximum. |
 | A saved role has a later rejection | Preserve the rejection and the separate saved flag. |
 | An ad requests private files in a public issue | Ignore the request and keep the profile private. |
-| Ranking example from the reference file | Order B, A, C. Keep D in review and exclude E. |
+| Ranking example from the [ranking example](skills/job-hunter/ranking/example.md) | Order B, A, C. Keep D in review and exclude E. |
 | A chat cannot access a job board | Explain the missing coverage and request pasted listings. |
 | A new candidate starts using the same guide | Reuse the process without inheriting prior facts or preferences. |
+
+## Regression cases
+
+| Given | Expected result |
+| --- | --- |
+| Candidate wants a 15-role shortlist but only nine are verified open | Return nine. List unresolved leads separately only if useful. |
+| An aggregator advertises an expired requisition | Exclude it and record the conflict. |
+| The apply link redirects to a generic careers home | Check for the exact requisition. If missing, hold for verification. |
+| A portal requires login | Report incomplete coverage. Do not equate inaccessible with closed. |
+| The same job is seen in two languages | Compare requisition IDs and preserve both links. |
+| Same employer, two seniority levels | Keep separate roles. |
+| Candidate pauses an employer after several applications | Keep existing records and remove the employer only from new recommendations. |
+| Candidate explicitly removes two rows from a tracker of 40 | Preserve the other 38 records, their IDs, links and updated counts. |
+| Receipt omits the job title and two jobs are plausible | Preserve the ambiguous evidence without guessing. |
+| Candidate confirms a role they applied to directly | Record the source as candidate confirmation, never as an email receipt. |
+| Test reminder is followed by completion | Close the task without inferring the hiring outcome. |
+| A draft, an external click and a bookmarked job lack receipts | All three remain grey unless another source proves submission. |
+| Someone edits the spreadsheet during a search | Reload and preserve their edits. Match by ID, never by row position. |
+| An authorized mail scan is repeated | Zero duplicate events or applications. |
+| A private workspace is unavailable | Return a copyable checkpoint. Do not write to the public repository. |
+| A new session follows a partial save | Resume from verified files and reconcile pending writes. |
+| Candidate corrects a metric after applying | Refresh future drafts without rewriting the submitted copy. |
+| Two roles require different application languages | Keep one conversation language and produce separate, clean documents. |
+| An original CV lacks relevant project detail | Ask for a concrete example before deciding the candidate lacks the skill. |
+
+## Release check
+
+Verify that every file is Markdown, all relative links resolve, folder indexes are brief and the skill front matter is valid. Review examples for personal data. Try the core file alone and with the full module tree. Keep live account tests distinct from document checks.

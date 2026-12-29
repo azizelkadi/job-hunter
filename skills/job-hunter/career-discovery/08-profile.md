@@ -52,3 +52,7 @@ Repeat for each significant example.
 ## Handoff
 
 Summarize job families, strongest evidence, unresolved gaps, active processes, pending follow-ups, profile changes and the next question. Keep private limits out of external drafts.
+
+## Ready to use
+
+Confirm the candidate can distinguish facts from assumptions. Mark each decisive requirement as supported, transferable, missing or deferred. List the next question and any restrictions on publication. Save only when authorized. A request to pause should produce a useful provisional profile even if the matrix is incomplete.

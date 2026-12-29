@@ -1,4 +1,4 @@
-# Interview branching examples
+# Branching examples
 
 These are fictional teaching examples. Ask the next relevant question only. Do not recite the entire sequence.
 
