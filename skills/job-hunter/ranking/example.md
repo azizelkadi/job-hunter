@@ -1,0 +1,25 @@
+# Worked comparison
+
+Use dimensionless test units. Set a floor of 100, a target of 120 and a preference adjustment of 4 for arrangement X. These inputs are arithmetic fixtures only. Ask each candidate for their own priorities.
+
+| Role | Base range | Arrangement | Comparison value | Fit | Pay score | Combined |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| A | 120–132 | X | 130 | 8 | 9 | 8.4 |
+| B | 120–140 | Y | 130 | 9 | 9 | 9.0 |
+| C | 140–160 | Y | 150 | 5 | 10 | 7.0 |
+| D | From 110 | X | Unknown | 8 | Pending | Review |
+| E | 90–98 | X | Excluded | 9 | — | Below floor |
+
+For A, the midpoint is 126. Adding 4 gives 130, halfway between the pay anchors 120 and 140. Its pay score is 9. The combined score is 0.6 × 8 + 0.4 × 9 = 8.4.
+
+B wins on fit. D needs an upper bound or a confirmed offer. E fails the actual-pay floor even though adding the preference to its upper bound would cross the threshold.
+
+## Salary evidence card
+
+- Job ID, source link, publication and retrieval dates
+- Exact location, employment type, working hours and currency
+- Published fixed range, variable terms, equity and vesting
+- Estimated range, matching role, level, geography, sample and date
+- Source conflicts, confidence and question for the recruiter
+
+A useful recruiter question is “What annual base range is budgeted for this role in my location, excluding any bonus or equity?”
