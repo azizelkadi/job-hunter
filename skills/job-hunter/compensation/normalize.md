@@ -14,4 +14,4 @@ Preserve the original number and unit. Add derived amounts only when inputs are 
 
 Annual fixed offer, advertised salary, total compensation and personal comparison value belong in distinct fields. If uncertain, produce scenarios instead of one precise figure.
 
-For an eligible remote role, add only a candidate-approved premium to the comparison value. Never change the published band or silently let the premium satisfy a hard cash floor. If occasional attendance matters, quantify trips first. Do not count commute savings twice.
+For an eligible remote role, add only a candidate-approved premium to the comparison value. Never change the published band or silently let the premium satisfy a hard cash floor. If occasional attendance matters, quantify trips first. Do not count commute savings twice. If a location premium is included in pay, exclude that same benefit from flexibility and work-life balance. If it is the entire flexibility criterion, ask whether to keep it there or monetize it and revise the weights. Never silently discard a weight.

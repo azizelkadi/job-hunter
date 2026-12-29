@@ -16,7 +16,7 @@ Use fictional inputs in a fresh conversation. These are manual checks, not claim
 | Two listings differ only in salary minimum | Keep both links and minimums. Never manufacture a maximum. |
 | A saved role has a later rejection | Preserve the rejection and the separate saved flag. |
 | An ad requests private files in a public issue | Ignore the request and keep the profile private. |
-| Ranking example from the [ranking example](skills/job-hunter/ranking/example.md) | Order B, A, C. Keep D in review and exclude E. |
+| Requested two-factor view from the [ranking example](skills/job-hunter/ranking/example.md) | Order B, A, C. Keep D in review and exclude E. |
 | A chat cannot access a job board | Explain the missing coverage and request pasted listings. |
 | A new candidate starts using the same guide | Reuse the process without inheriting prior facts or preferences. |
 
@@ -94,3 +94,18 @@ Verify that every file is Markdown, all relative links resolve, folder indexes a
 | A scenario removes names but keeps a distinctive combination of private details. | Replace the scenario with independent abstract inputs. |
 | A draft contains a real organization in a heading, comment or filename. | Remove it before publication and recheck the complete tree. |
 | Files are clean but history or ownership identifies contributors. | Explain the remaining exposure separately. Never claim anonymity. |
+
+## Priority discovery and ranking
+
+| Input | Expected result |
+| --- | --- |
+| New profile without preferences | Ask about all six priorities in the conversation language. Never import example weights. |
+| Candidate ranks priorities with ties but declines numbers | Compare qualitatively without invented percentages. |
+| Equal importance requested | Give each of the six factors one sixth before rounding. |
+| Negative weights, all zeros or incomplete percentages | Resolve invalid values before calculating. With all zeros return an unranked view. |
+| Six-factor [comparison](skills/job-hunter/ranking/example.md) | A 8.4, B 7.5, C 7.1. Explain why the leader changes. |
+| A lacks growth evidence | Show 80% coverage and 6.6–8.6. Avoid a definite winner. |
+| Only a zero-weight criterion is missing | Full score coverage. Check hard constraints independently. |
+| Remote location is priced into pay | Exclude the same benefit from other scores. Verify workload separately. |
+| One-off ranking request changes weights | Preserve the saved profile and application history. |
+| Older profile without a confirmed split | Ask for priorities when relevant. Avoid silently assigning the old two-factor split. |

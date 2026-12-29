@@ -19,8 +19,21 @@ Copy this template into your own private workspace. Keep this public copy blank.
 | Eligibility, contract and start date | | | |
 | Base salary, currency and period | | | |
 | Variable pay and benefits | | | |
-| Remote premium and ranking weights | | | |
+| Approved remote adjustment and scope | | | |
 | Excluded employers and review dates | | | |
+
+## Ranking preferences
+
+| Criterion | What matters | Priority or tie | Weight | Evidence to seek |
+| --- | --- | --- | --- | --- |
+| Pay | | | | |
+| Professional fit | | | | |
+| Stability | | | | |
+| Career growth | | | | |
+| Flexibility | | | | |
+| Work-life balance | | | | |
+
+Record the date, scope, confirmation status, tradeoff that informed the choice and any overlap removed. Leave unknown weights blank. Keep non-negotiable conditions in the decision criteria above.
 
 ## Timeline
 

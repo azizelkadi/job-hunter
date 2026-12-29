@@ -19,7 +19,7 @@ Keep your CV, messages, tracker and drafts in a separate private workspace. Chec
 | Start without a CV | Start Career Discovery and help me choose two reference jobs. |
 | Change careers | Compare my transferable skills with two roles in a new industry. |
 | Find openings | Search beyond familiar employers. Include dated sources, eligibility and pay. |
-| Decide | Rank unsent roles by fit and compensation. Show the effect of my stated preferences. |
+| Decide | Ask how I prioritize pay, fit, stability, career growth, flexibility and work-life balance. Rank unsent roles accordingly. |
 | Apply | Tailor my CV and cover letter. Explain the edits in my language. |
 | Track | Reconcile my tracker with these receipts and show ambiguous matches. |
 | Prepare | Simulate the interview in the employer’s language and coach me in mine. |

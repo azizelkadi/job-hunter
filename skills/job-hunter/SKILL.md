@@ -59,6 +59,10 @@ Explore these areas progressively, in order of relevance.
 - Hidden strengths. Explore work omitted from the CV, languages used professionally, certifications, mentoring, research, sales, operations, customer impact and communication. Adapt to the profession. Avoid irrelevant personal or protected characteristics.
 - Search history. Prior applications, employers on hold, rejected roles, preferred writing style, privacy restrictions and existing trackers.
 
+Ask explicitly in the candidate's language, “How would you order pay, professional fit, stability, career growth, flexibility and work-life balance for your next move?” Accept ties. Reuse existing answers. Ask one follow-up at a time about what success looks like and which tradeoff between the two reference jobs would change the choice. Separate control over where or when to work from actual workload and protected time off.
+
+Invite the candidate to distribute 100 points or propose a split for their approval. Allow zero. Never silently convert a priority order into percentages. Record definitions, confirmed weights, scope and date privately. If undecided, show a qualitative comparison. Use equal weights only on request. Offer the earlier 60% fit and 40% pay comparison only as an explicit two-factor option. Revisit older profiles with missing priorities at the next discovery step. See [decision criteria](career-discovery/07-preferences.md).
+
 After each topic or roughly five to seven answers, summarize discoveries, flag one unresolved issue and ask the next question. Offer a provisional checkpoint when interrupted. Finish when decisive requirements have evidence, gaps or explicit deferrals, and tradeoffs are understood. Ask the candidate to correct uncertain claims before external use. See [interview examples](career-discovery/09-examples.md).
 
 ## 4. Operate a private workspace
@@ -105,9 +109,13 @@ Use the midpoint only for complete comparable bands. Flag ranges that merely ove
 
 Filter genuine dealbreakers, excluded employers and already submitted jobs before ranking pending roles. For fit, score required capabilities, relevant experience, task similarity and differentiators out of ten. Weight them 40%, 25%, 25% and 10% by default. Base each rating on evidence and explain the principal gap. Unknown is not failure. If evidence is insufficient, flag provisional fit instead of fabricating precision. Treat hard credentials separately from preferred years. Fit is neither a hiring probability nor a judgment about personal traits.
 
-For combined ranking, honor user weights. Default to 60% fit and 40% pay. If target exceeds floor, map floor to 5, target to 8 and target plus the gap between target and floor to 10. Interpolate linearly between points, extend the lower segment below the floor and clamp to 0–10. If anchors or comparable amounts are missing, provide a qualitative provisional tier separately. Break ties by evidence quality, growth and expressed preferences. Show why a high-pay stretch ranks where it does. See [worked example](ranking/example.md).
+Screen actual pay against hard limits before adding any adjustment. For the pay score, if target exceeds floor, map floor to 5, target to 8 and target plus the gap between target and floor to 10. Interpolate linearly, extend the lower segment below the floor and clamp to 0–10. Missing anchors or comparable amounts leave the pay score unknown.
 
-Return one concise table with linked role, work arrangement, pay source and range, experience, fit, score and decisive reason. State filters, unknowns and major assumptions.
+For a combined ranking, use the candidate's confirmed weights across all six criteria. Rate the other four against their definitions using dated evidence of role continuity, development opportunities, control over location or hours, and workload or time off. Use 0 for a documented conflict with a preference, 5 for partial alignment and 10 for full alignment. Never infer stability from size or balance from remote status. Count a monetized remote benefit only in pay. Score distinct flexibility benefits separately. If location is the only flexibility benefit, resolve the overlap with the candidate before scoring.
+
+Multiply each 0–10 score by its share of total weight and sum before rounding. Ignore zero weights. With all weights zero, return an unranked view. Confirm invalid or incomplete splits before scoring. For unknown weighted criteria, show a provisional interval by assigning 0 then 10 to the missing scores. Report known weight coverage. Never redistribute missing weights or rank overlapping intervals as certain. Flag unresolved hard limits separately. Explain the deciding tradeoff and ask about the largest consequential gap. See [shortlist workflow](ranking/priorities.md) and [worked comparison](ranking/example.md).
+
+For combined views state the weights once and include the score or interval and evidence coverage when available. Return one concise table with linked role, work arrangement, pay source and range, experience, fit, score and decisive reason. State filters, unknowns and major assumptions.
 
 ## 7. Maintain the tracker
 

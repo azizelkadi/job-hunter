@@ -24,6 +24,7 @@ Record the task, filters, source coverage, query variants, languages, pages chec
 - Experience alternatives and exclusions
 - Published base, estimated pay, variable, currency, period and confidence
 - Dated sources and conflicting figures
+- Role continuity, development, control of location and hours, typical workload and time off, with dated evidence or unknowns
 - Matching evidence IDs, gaps and next question
 - Related applications, possible duplicates and disposition
 ```
@@ -32,4 +33,4 @@ Use [vacancy checks](../job-search/open-status.md) before publishing a shortlist
 
 ## shortlist.md
 
-This is a dated view. Record candidate criteria version, filters, scoring weights, exclusions, ranked IDs, reasons, unresolved pay and sensitivity to assumptions. Regenerate after changes. Never change application states because a rank changed.
+This is a dated view. Record candidate criteria version, filters, confirmed weights and scope, scoring evidence per criterion, coverage, provisional bounds, adjustments counted once, exclusions, ranked IDs, reasons, unresolved pay and sensitivity to assumptions. Regenerate after changes. Never change application states because a rank changed.

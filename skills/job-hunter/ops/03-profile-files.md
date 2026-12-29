@@ -4,7 +4,7 @@ Keep notes in the candidate's conversation language. Preserve original terms whe
 
 | File | One record per | Required fields |
 | --- | --- | --- |
-| preferences.md | Decision | Category, value, hard or preferred, reason, effective date, expiry |
+| preferences.md | Decision | Category, value, hard or preferred, reason, effective date, expiry, six ranking priorities and definitions, weights, approval and scope |
 | cv-source.md | Original revision | Date, private file reference, language, original headings and relevant factual extract |
 | experience.md | R ID | Employer, formal title, dates, workload, type, scope, individual responsibilities, evidence IDs |
 | projects.md | P ID | Problem, stakeholders, role ID if applicable, constraints, choices, tools, scale, result, limits |

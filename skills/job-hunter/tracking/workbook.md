@@ -7,6 +7,7 @@ Use the candidate’s existing file and column names where possible. For a new w
 | Daily view | Employer, role, status, next step, review date, job link, latest evidence link |
 | Location | Country, city, remote eligibility, arrangement, office days, required visits, time zone |
 | Fit | Experience, prerequisites, evidence, gap, fit, score and ranking rationale |
+| Ranking | Stability, career growth, flexibility, work-life balance, evidence, criteria version, combined score or provisional bounds, weight coverage |
 | Pay | Currency, contract type, period, published low/high, estimated low/high, actual fixed offer, variable, equity, pay source, confidence and comparison value |
 | Evidence | Source type, application date, latest event, receipt, portal state and last verification |
 | Context | Sector, company description, role summary, language, deadline, recruiter and private notes |
