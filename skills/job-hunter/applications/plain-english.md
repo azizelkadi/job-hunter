@@ -18,13 +18,13 @@ Keep the candidate's ideas when editing. Correct grammar and spelling without ma
 
 ## Editing examples
 
-These fictional examples assume the details in the final column have been confirmed. Ask for the missing fact before adding specificity.
+Use the patterns below only after the missing details are confirmed. Resolve all placeholders before delivery.
 
-| Draft | Question to ask in private | Possible revision |
+| Draft | Question to ask in private | Revision pattern |
 | --- | --- | --- |
-| I improved the customer experience. | What did customers find difficult? | Guests kept asking where to collect their keys, so I added directions to the booking email. |
-| I spearheaded the entire project. | Which part was yours? | I wrote the training notes. Two colleagues ran the workshops. |
-| I am excited about your innovative culture. | Which part of the work appeals to you? | I want to teach evening classes because I enjoy working with adults who are returning to study. |
+| I improved the experience. | Which difficulty did you address? | People struggled with [task], so I changed [step]. |
+| I led the whole project. | Which part was yours? | I handled [part]. Others handled [remaining work]. |
+| I admire your culture. | Which task appeals to you? | I want to [task] because [reason]. |
 
 ## Final copy
 

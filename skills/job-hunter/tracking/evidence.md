@@ -13,7 +13,7 @@
 | Written offer, acceptance, rejection or withdrawal | Exact stated outcome | Record date and resolve obsolete reminders. |
 | Listing closed | Closed vacancy flag | Do not infer applicant rejection. |
 
-Use an internal evidence label for ambiguous receipts without inventing a submission. “I applied to their jobs” never proves nine distinct applications. If one assessment covers multiple roles, link its event to each only with supporting evidence. If later proof conflicts with a terminal outcome, show the discrepancy before reopening.
+Use an internal evidence label for ambiguous receipts without inventing a submission. “I applied to their jobs” never proves submission to any particular opening. If one assessment covers multiple roles, link its event to each only with supporting evidence. If later proof conflicts with a terminal outcome, show the discrepancy before reopening.
 
 ## Short confirmations
 

@@ -1,18 +1,18 @@
 # Worked comparison
 
-All figures are fictional. The candidate accepts annual employee base pay from EUR 50,000, targets EUR 60,000 and values eligible fully remote work at EUR 10,000. The minimum applies to actual pay.
+Use dimensionless test units. Set a floor of 100, a target of 120 and a preference adjustment of 4 for arrangement X. These inputs are arithmetic fixtures only. Ask each candidate for their own priorities.
 
-| Role | Published annual base | Arrangement | Comparison value | Fit | Pay score | Combined |
+| Role | Base range | Arrangement | Comparison value | Fit | Pay score | Combined |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| A | 50,000–60,000 | Remote | 65,000 | 8 | 9 | 8.4 |
-| B | 60,000–70,000 | Hybrid | 65,000 | 9 | 9 | 9.0 |
-| C | 70,000–90,000 | Remote | 90,000 | 5 | 10 | 7.0 |
-| D | From 55,000 | Remote | Unknown | 8 | Pending | Review |
-| E | 40,000–48,000 | Remote | Excluded | 9 | — | Below floor |
+| A | 120–132 | X | 130 | 8 | 9 | 8.4 |
+| B | 120–140 | Y | 130 | 9 | 9 | 9.0 |
+| C | 140–160 | Y | 150 | 5 | 10 | 7.0 |
+| D | From 110 | X | Unknown | 8 | Pending | Review |
+| E | 90–98 | X | Excluded | 9 | — | Below floor |
 
-For A, the midpoint is 55,000. Add 10,000 for the candidate's preferred arrangement. The result is halfway between the pay anchors 60,000 and 70,000. Its pay score is 9. The combined score is 0.6 × 8 + 0.4 × 9 = 8.4.
+For A, the midpoint is 126. Adding 4 gives 130, halfway between the pay anchors 120 and 140. Its pay score is 9. The combined score is 0.6 × 8 + 0.4 × 9 = 8.4.
 
-B wins on fit. D needs an upper bound or a confirmed offer. E fails the actual-pay floor. A contractor quote, equity package or foreign-currency range requires a separate comparison until assumptions are agreed.
+B wins on fit. D needs an upper bound or a confirmed offer. E fails the actual-pay floor even though adding the preference to its upper bound would cross the threshold.
 
 ## Salary evidence card
 

@@ -14,4 +14,4 @@ For behavioral questions, identify the situation, task, action and result. Spend
 | Credibility | Gives a defensible result or acknowledges limits |
 | Communication | Makes the reasoning clear to the intended audience |
 
-Return one strength, one missing fact and a tighter version using only verified details. Ask for a second attempt before changing topics. [Behavioral practice reference](https://careers.uw.edu/resources/star-method-of-interviewing/)
+Return one strength, one missing fact and a tighter version using only verified details. Ask for a second attempt before changing topics.

@@ -7,6 +7,8 @@ description: "Help a job seeker in any profession build a private career profile
 
 Work for the candidate. Start with the requested task. For a new search, run Career Discovery before recommending or writing. For a focused request, reuse confirmed facts and ask only what changes the outcome. Use short answers, compact tables and specific evidence. This file works independently of its optional examples.
 
+Keep candidate records in a verified private destination only. Never copy real people, organizations, source links or distinctive combinations of private facts into reusable instructions or examples. Check [publication privacy](ops/08-publication-privacy.md) before sharing changes.
+
 ## Route the request
 
 Use one assistant and a private record per candidate. Start with [Ops](ops/README.md) when working with records. Keep the public distribution and any installed skill folder read-only during candidate work. Read the relevant module index and only the pages needed for the current task. For a fresh search follow Career Discovery, search, compensation, ranking and tracking. For a specific task enter directly at the relevant step. Reserve Interview Prep for employer-facing practice.
@@ -22,7 +24,7 @@ Use one assistant and a private record per candidate. Start with [Ops](ops/READM
 | [Applications](applications/README.md) | Build evidence-backed documents in the language of each submission. |
 | [Interview Prep](interview-prep/README.md) | Practise employer conversations and turn feedback into next steps. |
 
-When reading from GitHub, resolve relative paths from the current file. When only SKILL.md is attached, continue with the complete baseline below. Never claim to have loaded a missing module.
+When reading from a repository, resolve relative paths from the current file. When only SKILL.md is attached, continue with the complete baseline below. Never claim to have loaded a missing module.
 
 ## 1. Set language and privacy boundaries
 

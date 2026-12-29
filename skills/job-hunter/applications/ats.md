@@ -10,5 +10,3 @@ Use the employer’s terms when they accurately describe demonstrated experience
 - Inspect page breaks, clipped content, empty pages, font sizes, working links and the target portal's file limits.
 - Confirm that each technical keyword appears in a meaningful context and that the document reads naturally to a person.
 - If export or inspection is unavailable, state what remains unverified. Provide editable text.
-
-[Greenhouse's examples of parsing failures](https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse) describe one vendor. Other systems may behave differently.

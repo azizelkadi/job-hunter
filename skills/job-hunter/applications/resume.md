@@ -10,8 +10,6 @@
 
 ## Same evidence, two applications
 
-A fictional employee automated report preparation and helped two supervisors interpret it. For an engineering position, emphasize automation, quality checks and maintenance if verified. For a business position, emphasize the users and decisions supported. Neither version may invent adoption, impact or a new title.
+When a contribution involved both execution and coordination, lead with the aspect the vacancy emphasizes. Preserve the same scope, title and outcome across versions.
 
 Keep an editable master and a job-specific export if requested. Use a descriptive filename with role, employer, language and date. Distinguish drafts from the exact submitted file.
-
-[Further reading from Harvard's career center](https://careerservices.fas.harvard.edu/resources/hes-create-impactful-resumes-and-cover-letters/)

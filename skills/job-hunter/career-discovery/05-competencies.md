@@ -11,7 +11,7 @@ Organize skills by the outcomes they enable. Ask for depth only on capabilities 
 | Independent | Owned delivery, decisions and quality checks |
 | Leads | Established standards, coached others or owned cross-team results |
 
-Record direct evidence separately from transfer. An analyst who built dashboards in one tool may understand data modeling while still needing another tool. Avoid substituting a similar product name in a CV.
+Record direct evidence separately from transfer. Using one tool can demonstrate a transferable method. Confirm direct experience with each required tool separately. Avoid substituting a similar product name in a CV.
 
 ## Pick a domain probe
 

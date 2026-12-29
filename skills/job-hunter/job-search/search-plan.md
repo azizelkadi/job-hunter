@@ -4,12 +4,12 @@ Start with the candidate's outcomes and constraints. Use the private search log 
 
 ## Assemble a search matrix
 
-| Axis | Examples for one fictional analyst |
+| Axis | How to expand coverage |
 | --- | --- |
-| Titles | Analyst, insights specialist, research analyst, decision scientist |
-| Tasks | Forecast demand, optimize pricing, evaluate experiments |
-| Domain | Insurance, retail, travel, public services, logistics |
-| Employer | New ventures, growing former startups, public companies, local specialists |
+| Titles | Core title, adjacent roles, alternate seniority labels |
+| Tasks | Search for a recurring responsibility, a deliverable and a required capability |
+| Domain | Current field, adjacent sectors and unfamiliar fields using the same skills |
+| Employer | Vary size, maturity and ownership structure |
 | Channel | Employer sites, hiring platforms, specialist boards, professional networks |
 | Language | Local job titles, English titles and relevant local abbreviations |
 | Geography | Home country remote, eligible regional remote, commutable cities |

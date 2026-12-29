@@ -12,14 +12,14 @@ If numbers cannot be shared, capture a verified qualitative outcome such as adop
 
 ## Example card
 
-| Field | Fictional example |
+| Field | Private input |
 | --- | --- |
 | Evidence ID | E01 |
-| Fact | Rebuilt a weekly report used by two store leads |
-| Scope | Wrote checks and automated export. Manager chose the indicators. |
-| Result | Preparation went from four hours to one per week over six observed weeks |
-| Limit | No client names, revenue or internal screenshots |
-| Safe wording | Automated weekly reporting for two store leads, cutting preparation from four hours to one. |
-| Open question | Was the reduction sustained beyond the trial? |
+| Fact | Confirmed deliverable and intended audience |
+| Scope | Personal action and decisions reserved to others |
+| Result | Verified change, units and observation period |
+| Limit | Details to omit from public wording |
+| Safe wording | Approved action plus supported outcome |
+| Open question | What still needs confirmation? |
 
 Collect stories about failure, conflict and learning as well as successes. Mark when a detail is suitable only for private preparation.

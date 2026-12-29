@@ -4,9 +4,9 @@ Keep four independent fields: conversation, original posting, submission and pra
 
 | Situation | Action |
 | --- | --- |
-| Spanish discussion and English application | Explain in Spanish. Draft clean English documents. |
-| A French CV and a German job page translated by a browser | Check the original and the application instructions. Do not assume French or the browser language. |
-| Employer requests an English CV and local-language answers | Set separate output languages by document and field. |
+| Conversation and application languages differ | Coach in the preferred language and draft in the required language. |
+| The browser translated the vacancy | Verify the original instructions independently of the CV and browser languages. |
+| Employer requests different languages for the CV and answers | Set separate output languages by document and field. |
 | Multilingual posting with no clear rule | Ask one question about the intended recipient. |
 | A new job requires another language | Update that job only. Keep the candidate's chat preference. |
 | Mock interview in a third language | Conduct the simulation in that language, then switch back for coaching. |

@@ -1,15 +1,9 @@
 # Public job boards
 
-For public discovery, prefer the board linked from the employer's site. Where the environment allows published read-only feeds, use the employer's documented board identifier. Use the actual employer domain and region. Do not infer a site identifier from a candidate's private URL or use protected recruiting APIs.
+1. Start on the employer’s careers page. Follow its current public board link and confirm the hiring entity and region. Use the visible interface if no public feed is documented.
+2. For a documented public feed, read the current provider instructions. Take the board identifier from the verified link. Use only the documented read operation, region and pagination parameters. Never guess endpoints or submit forms to test them.
+3. Follow page links or cursors until exhausted. Stop on repeated cursors, access restrictions or rate limits. Record partial coverage and the last page checked privately.
+4. Collect the posting ID, title, locations, eligibility, compensation text, closing date and canonical detail and application links. Keep location variants when terms differ.
+5. Compare the detail page with the feed. A stale record can survive after intake closes. Check the [open status](open-status.md) before recommending a listing. Keep unresolved conflicts in the verification queue.
 
-| Board | Optional public GET pattern | Useful evidence |
-| --- | --- | --- |
-| [Greenhouse](https://docs.greenhouse.io/job-board.html) | `https://boards-api.greenhouse.io/v1/boards/{board_token}/jobs?content=true` | Posting ID, title, location, absolute URL and description |
-| [Lever](https://github.com/lever/postings-api) | `https://api.lever.co/v0/postings/{site}?mode=json` or the documented EU host `api.eu.lever.co` | Posting ID, hosted page, application URL, teams and locations |
-| [Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api) | `https://api.ashbyhq.com/posting-api/job-board/{board_name}?includeCompensation=true` | Job URL, application URL, work model and available compensation |
-
-Check the current provider documentation if the response differs or access requires credentials. Follow pagination where available. Do not promote unlisted or internal-only records. A missing field is unknown. An updated timestamp may reflect an edit rather than a new posting.
-
-Open the specific application page and run the [open-status check](open-status.md). A feed is a discovery source, not evidence that the candidate applied. Never use submission endpoints during discovery.
-
-Without direct feed access, use the public careers interface or a focused web query such as `site:jobs.ashbyhq.com "role" "country"`. Search snippets alone belong in the verification queue.
+For manual discovery, search for the role and location within the verified careers domain. Repeat with a task synonym and without the location filter. Use search results only to find the original posting.
