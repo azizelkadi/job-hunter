@@ -14,13 +14,31 @@ Read all available questions first. Keep a short private list of what each answe
 
 | Prompt | What to write |
 | --- | --- |
-| Why this role? | Name a task in the posting and explain why it interests the candidate. Do not promise ownership the posting never mentions. |
 | What did you own? | Explain one decision the candidate made and what someone did with the result. Respect disclosure limits. |
-| What went wrong? | State the original goal, what failed and what changed. Leave out unmeasured improvements. |
 | Anything else? | Address an unanswered concern, such as an explicit alternative to the experience requirement. Skip optional filler. |
 | Language level or certification? | Distinguish self-assessment from a certificate. Include professional use when confirmed. |
 
 Keep a proposed salary, an amount confirmed as entered and an employer offer separate. Completing a form does not establish which amount the candidate chose.
+
+## Answer the question
+
+Break a multi-part prompt into private checks. Answer every part in the order that reads most naturally. If one fact is missing, ask about it before writing a final version. Offer a fictional illustration only when clearly labeled and separate from any text meant to be sent.
+
+| Question | Useful evidence | Avoid |
+| --- | --- | --- |
+| Why this employer and this job? | One verified detail about the work and the candidate's reason for wanting to do it here. | Claims of lifelong interest or assumptions about team culture. |
+| What achievement are you proud of? | The obstacle, the decision the candidate made and its observed effect. | Assigning the whole team's result to one person. |
+| Tell us about a failure. | The target that was missed and a specific change in later work. | Inventing a successful second attempt. |
+| How have you used a tool? | The task, frequency, level of responsibility and how the output was checked. | Calling occasional use implementation or ownership. |
+| What product inspires you? | A real feature the candidate can explain, what it changed for them and one design choice they noticed. | Choosing an impressive name without evidence of familiarity. |
+| What makes you different? | A combination of experiences that changed how the person solved one problem. | A list of qualifications or claims about other candidates. |
+| How would you handle this situation? | State an assumption, a first action and how to judge the result. | Describing a proposed approach as past experience. |
+
+For a yes/no question, answer directly when the evidence supports it. If the candidate has used a related tool, name it accurately in any available explanation. For a required numeric field, check the unit and use only a supported value.
+
+## Shortening an answer
+
+Keep the direct answer, the personal decision and the outcome. Cut generic openings and repeated background first. Keep any qualification that changes the meaning. Apply the [plain English review](plain-english.md) after the last edit.
 
 ## Last step
 
